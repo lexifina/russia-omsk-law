@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:32:47Z",
+ "generated": "2026-12-02T06:16:45Z",
  "latest": {
   "pravo-omsk|russia/omsk/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1327,
     "source_in_scope": 1327
    },
-   "check_id": "ru-pravo-omsk-20261201T055459Z",
+   "check_id": "ru-pravo-omsk-20261202T054736Z",
    "commits": null,
    "corpus": "russia/omsk/acts",
    "error": null,
-   "finished": "2026-12-01T05:55:49Z",
+   "finished": "2026-12-02T05:48:12Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region55: 1327 law-type documents listed (every page read); 1327 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1327 law-type documents in block region55; newest published 2026-11-27",
    "source": "pravo-omsk",
-   "started": "2026-12-01T05:54:59Z",
+   "started": "2026-12-02T05:47:36Z",
    "unexplained": 0,
    "update": {
     "parts": []
