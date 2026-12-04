@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:16:22Z",
+ "generated": "2026-12-04T06:16:46Z",
  "latest": {
   "pravo-omsk|russia/omsk/acts": {
    "attempt": 1,
@@ -12,26 +12,42 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1327,
+    "checked": 1338,
     "current": 1327,
     "gone": 0,
     "held": 1327,
     "newest_in_repo": "2026-11-27",
-    "pending": 0,
+    "pending": 11,
     "repo": 1327,
-    "source_in_scope": 1327
+    "source_in_scope": 1338
    },
-   "check_id": "ru-pravo-omsk-20261203T054452Z",
-   "commits": null,
+   "check_id": "ru-pravo-omsk-20261204T054614Z",
+   "commits": {
+    "count": 2,
+    "from": "94440b647d99d3390df7b9de4239962426eb9d65",
+    "to": "cf8fbf34f55557ff7dede730d183c2f2ba4798f9"
+   },
    "corpus": "russia/omsk/acts",
    "error": null,
-   "finished": "2026-12-03T05:45:25Z",
+   "finished": "2026-12-04T05:47:16Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region55: 1327 law-type documents listed (every page read); 1327 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region55: 1338 law-type documents listed (every page read); 1327 held here; 11 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "5500202612030004",
+     "5500202612030005",
+     "5500202612030006",
+     "5500202612030007",
+     "5500202612030008",
+     "5500202612030009",
+     "5500202612030010",
+     "5500202612030011",
+     "5500202612030012",
+     "5500202612030013",
+     "5500202612030014"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +55,38 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "5500202612030004",
+     "5500202612030005",
+     "5500202612030006",
+     "5500202612030007",
+     "5500202612030008",
+     "5500202612030009",
+     "5500202612030010",
+     "5500202612030011",
+     "5500202612030012",
+     "5500202612030013",
+     "5500202612030014"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1327 law-type documents in block region55; newest published 2026-11-27",
+   "snapshot": "1338 law-type documents in block region55; newest published 2026-12-03",
    "source": "pravo-omsk",
-   "started": "2026-12-03T05:44:52Z",
+   "started": "2026-12-04T05:46:14Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261204-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +95,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 13,
-    "versions_checked": 246,
+    "versions_checked": 247,
     "versions_differ": 0
    }
   }
